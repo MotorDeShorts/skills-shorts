@@ -4,7 +4,7 @@ Cuatro skills para [Claude Code](https://claude.com/claude-code), una por cada e
 
 ## Empieza en 3 pasos
 
-**1. Descarga la carpeta:** [descargar ZIP](https://github.com/MotorDeShorts/skills-shorts/archive/refs/heads/main.zip). Descomprímela.
+**1. Descarga la carpeta:** [descargar ZIP](https://github.com/MotorDeShorts/skills-shorts/archive/refs/heads/main.zip) (doble clic para descomprimirla; en Windows, clic derecho → Extraer todo).
 
 **2. Instala.** Abre esa carpeta en Claude Code y pega esto:
 
