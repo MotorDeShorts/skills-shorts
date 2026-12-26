@@ -158,7 +158,7 @@ Descarga datos abiertos y gratuitos de la línea de costa de [CAMBIA ESTO POR TU
 **P3C · El aspecto y superponer**
 
 ```text
-Usa measurements.md. Vista casi cenital. Los dos territorios se salen del cuadro: [CAMBIA ESTO POR LO TUYO: Rusia a la izquierda, teñida de azul con rayas diagonales claras; Alaska a la derecha, teñida de rosa]. Un mar verde azulado, plano y liso. Rótulos gruesos, blancos y en cursiva, sin contorno, girados 6 grados: [RUSIA, EE. UU.]. Una línea amarilla continua de costa a costa, con borde oscuro y la etiqueta [~50 mi]. Renderiza una imagen fija, ponla encima de reference.png al 50 % de opacidad y al mismo tamaño, y hazme una lista de todo lo que no encaje.
+Usa measurements.md. Vista casi cenital. Los dos territorios se salen del cuadro: [CAMBIA ESTO POR LO TUYO: Rusia a la izquierda, teñida de azul con rayas diagonales claras; Alaska a la derecha, teñida de rosa]. Un mar verde azulado, plano y liso. Rótulos gruesos, blancos y en cursiva, sin contorno, girados 6 grados: [RUSIA, EE. UU.]. Una línea amarilla continua de costa a costa, con borde oscuro y la etiqueta [~80 km]. Renderiza una imagen fija, ponla encima de reference.png al 50 % de opacidad y al mismo tamaño, y hazme una lista de todo lo que no encaje.
 ```
 
 Ahora corrige con [PC](#corregir-el-mismo-para-los-cuatro). Esta fue la nuestra (P3D), de ejemplo; **la tuya tendrá otros números, no la copies**:
@@ -168,7 +168,7 @@ Ahora corrige con [PC](#corregir-el-mismo-para-los-cuatro). Esta fue la nuestra 
 **P3E · Un plano (extra, nuestro ejemplo)**
 
 ```text
-Plano 4, del segundo 6,4 al 9,4: la cámara se inclina hasta unos 45 grados y el mar se vacía, dejando ver un fondo marino marrón con curvas de nivel finas. Un ancla blanca sobre la línea del cruce, con la etiqueta ~180 ft. La forma del fondo marino es una ilustración, no una profundidad medida; solo la cifra es real. Renderízalo primero en pequeño, como prueba.
+Plano 4, del segundo 6,4 al 9,4: la cámara se inclina hasta unos 45 grados y el mar se vacía, dejando ver un fondo marino marrón con curvas de nivel finas. Un ancla blanca sobre la línea amarilla, con la etiqueta ~55 m. La forma del fondo marino es una ilustración, no una profundidad medida; solo la cifra es real. Renderízalo primero en pequeño, como prueba.
 ```
 
 Comprueba tú la distancia antes de publicar. Y si algún dato pide que lo cites, cítalo en la descripción.
