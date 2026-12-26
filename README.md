@@ -4,12 +4,12 @@ Cuatro skills para [Claude Code](https://claude.com/claude-code), una por cada e
 
 ## Empieza en 3 pasos
 
-**1. Descarga la carpeta:** [descargar ZIP](https://github.com/MotorDeShorts/skills-shorts/archive/refs/heads/main.zip) (doble clic para descomprimirla; en Windows, clic derecho → Extraer todo).
+**1. Abre [Claude Code](https://claude.com/claude-code)** en una carpeta vacía.
 
-**2. Instala.** Abre esa carpeta en Claude Code y pega esto:
+**2. Pega esto.** Descarga e instala todo solo, también Blender si no lo tienes:
 
 ```text
-Ejecuta install.py, el instalador que hay en esta carpeta, ayúdame a arreglar lo que marque como MISSING y avísame cuando las cuatro skills estén listas.
+Instala las cuatro skills gratis de https://github.com/MotorDeShorts/skills-shorts: clónalo en ./skills-shorts (si no hay git, descarga el ZIP y descomprímelo ahí), ejecuta python3 skills-shorts/install.py (en Windows, python skills-shorts/install.py), ayúdame a arreglar lo que marque como MISSING y avísame cuando las cuatro skills estén listas.
 ```
 
 **3. Haz tu Short.** Abre **[PROMPTS.md](PROMPTS.md)**, elige un estilo y copia los prompts uno a uno.
@@ -17,6 +17,8 @@ Ejecuta install.py, el instalador que hay en esta carpeta, ayúdame a arreglar l
 Todo es gratis menos Claude Code, que necesita un plan de pago. Funciona en Mac (con chip de Apple) y en Windows. Cada imagen la dibuja tu ordenador: un Short terminado puede tardar horas.
 
 Si al escribir `/` no te sale una skill, cierra Claude Code y vuelve a abrirlo.
+
+**¿Prefieres hacerlo como en el vídeo?** [Descarga el ZIP](https://github.com/MotorDeShorts/skills-shorts/archive/refs/heads/main.zip), haz doble clic para descomprimirlo (en Windows: clic derecho → Extraer todo), abre esa carpeta en Claude Code y pega: `Ejecuta install.py, ayúdame a arreglar lo que marque como MISSING y avísame cuando las cuatro skills estén listas.`
 
 ## Los cuatro estilos
 
