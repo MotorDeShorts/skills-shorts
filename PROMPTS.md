@@ -22,16 +22,15 @@ Tres cosas que se repiten:
 
 ## Instalación (una sola vez)
 
-1. Instala [Blender](https://www.blender.org/download/). Es gratis.
-2. Instala [Claude Code](https://claude.com/claude-code). Necesita un plan de pago. Si nunca has abierto una terminal, usa la aplicación de escritorio.
-3. Descarga la carpeta de las skills y descomprímela: https://github.com/MotorDeShorts/skills-shorts/archive/refs/heads/main.zip
-4. Abre esa carpeta en Claude Code y pega esto:
+Abre [Claude Code](https://claude.com/claude-code) en una carpeta vacía y pega esto. Instala las cuatro skills, y también Blender si no lo tienes:
 
 **PI · Instalar las skills**
 
 ```text
-Ejecuta install.py, el instalador que hay en esta carpeta, ayúdame a arreglar lo que marque como MISSING y avísame cuando las cuatro skills estén listas.
+Instala las cuatro skills gratis de https://github.com/MotorDeShorts/skills-shorts: clónalo en ./skills-shorts (si no hay git, descarga el ZIP y descomprímelo ahí), ejecuta python3 skills-shorts/install.py (en Windows, python skills-shorts/install.py), ayúdame a arreglar lo que marque como MISSING y avísame cuando las cuatro skills estén listas.
 ```
+
+Hace lo mismo que en el vídeo, donde descargas la carpeta y pides ejecutar el instalador: aquí va todo junto. Puede tardar unos minutos. Todo es gratis menos Claude Code, que necesita un plan de pago. Si nunca has abierto una terminal, usa su aplicación de escritorio.
 
 Las cuatro skills se usan con `/flat-character-3d-world`, `/toy-block-figures`, `/relief-map` y `/night-street`. Por dentro están escritas en inglés; tú les hablas en español.
 
