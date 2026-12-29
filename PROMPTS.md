@@ -10,20 +10,28 @@ En el mismo orden que en el vídeo. Copia, pega y mira lo que sale antes de pasa
 
 ## La voz, lo primero
 
-Sirve para que las imágenes y los subtítulos vayan a la vez que la voz. Vale para los cuatro estilos. **¿Tu Short no lleva voz? Sáltatelo.** (En el vídeo: PV)
-
-1. Haz la voz con ElevenLabs. Gasta créditos de tu cuenta. Elige una forma:
-   - **Que la haga Claude:** [conecta ElevenLabs con Claude](https://elevenlabs.io/mcp) y dile: «Haz la voz de este texto con ElevenLabs: [tu texto]. Antes dime cuántos créditos cuesta y espera mi sí. Guarda el audio en esta carpeta».
-   - **A mano:** entra en [ElevenLabs](https://elevenlabs.io), pega el texto, elige una voz, descarga el audio y mételo en la carpeta que tienes abierta en Claude Code.
-2. Con el audio ya en la carpeta, pega esto:
+Copia esto y pégalo. Claude hace la voz y saca en qué segundo se dice cada palabra. Tú solo entras en tu cuenta de ElevenLabs y dices que sí al precio, que se paga con tus créditos. **¿Tu Short no lleva voz? Sáltatelo.**
 
 ```text
-En esta carpeta hay una grabación de voz con mi guion. Si no se llama
-voice.m4a, búscala y dime cómo se llama. Claude Code no puede escuchar
-audio por sí solo, así que instala una herramienta gratuita de voz a
-texto que funcione en este ordenador, transcribe la grabación y guarda
-en words.json el inicio y el final de cada palabra. Después haz que cada
-plano y cada subtítulo cuadren con esas palabras.
+Haz tú la voz de mi Short con ElevenLabs. El texto es:
+[pega aquí el texto de tu Short]
+
+1. Si en esta carpeta ya hay un audio con ese texto, úsalo y pasa al
+   punto 4.
+2. Si ElevenLabs no está conectado, conéctalo tú con su servidor MCP
+   oficial, https://api.elevenlabs.io/v1/mcp, y dime paso a paso qué
+   pulso para entrar en mi cuenta. Si hay que reiniciar la sesión,
+   avísame. No me pidas claves ni contraseñas.
+3. Elige una voz que pegue con el texto. Dime cuál es, cuántos créditos
+   cuesta y si mi plan me deja usarla en YouTube, y espera mi sí. Haz
+   una sola toma, descárgala y guárdala en esta carpeta como voice.mp3.
+   Si no puedes descargarla, dime qué botón pulso.
+4. Claude Code no puede escuchar audio por sí solo, así que instala una
+   herramienta gratuita de voz a texto que funcione en este ordenador.
+   Transcribe el audio, corrige con mi texto las palabras que oiga mal y
+   guarda en words.json el inicio y el final de cada palabra.
+5. Enséñame la lista de palabras con su segundo y para. Desde ahora,
+   cada plano y cada subtítulo tienen que cuadrar con ella.
 ```
 
 ## Estilo 1: personaje plano en un mundo 3D
