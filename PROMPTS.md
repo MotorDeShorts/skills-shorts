@@ -12,9 +12,10 @@ En el mismo orden que en el vídeo. Copia, pega y mira lo que sale antes de pasa
 
 Sirve para que las imágenes y los subtítulos vayan a la vez que la voz. Vale para los cuatro estilos. **¿Tu Short no lleva voz? Sáltatelo.** (En el vídeo: PV)
 
-1. Entra en [ElevenLabs](https://elevenlabs.io), pega el texto de tu Short, elige una voz y descarga el audio.
-2. Mete ese audio en la carpeta que tienes abierta en Claude Code.
-3. Pega esto:
+1. Haz la voz con ElevenLabs. Gasta créditos de tu cuenta. Elige una forma:
+   - **Que la haga Claude:** [conecta ElevenLabs con Claude](https://elevenlabs.io/mcp) y dile: «Haz la voz de este texto con ElevenLabs: [tu texto]. Antes dime cuántos créditos cuesta y espera mi sí. Guarda el audio en esta carpeta».
+   - **A mano:** entra en [ElevenLabs](https://elevenlabs.io), pega el texto, elige una voz, descarga el audio y mételo en la carpeta que tienes abierta en Claude Code.
+2. Con el audio ya en la carpeta, pega esto:
 
 ```text
 En esta carpeta hay una grabación de voz con mi guion. Si no se llama
