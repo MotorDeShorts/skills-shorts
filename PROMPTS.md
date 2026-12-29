@@ -12,9 +12,7 @@ En el mismo orden que en el vídeo. Copia, pega y mira lo que sale antes de pasa
 
 Sirve para que las imágenes y los subtítulos vayan a la vez que la voz. Vale para los cuatro estilos. **¿Tu Short no lleva voz? Sáltatelo.** (En el vídeo: PV)
 
-1. Consigue el audio con el texto de tu Short. Puedes hacerlo de dos formas:
-   - **Con ElevenLabs:** pega el texto, elige una voz y descarga el audio.
-   - **Con tu voz:** léelo en voz alta y grábate con el móvil, como una nota de voz.
+1. Entra en [ElevenLabs](https://elevenlabs.io), pega el texto de tu Short, elige una voz y descarga el audio.
 2. Mete ese audio en la carpeta que tienes abierta en Claude Code.
 3. Pega esto:
 
