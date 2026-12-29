@@ -10,7 +10,11 @@ En el mismo orden que en el vídeo. Copia, pega y mira lo que sale antes de pasa
 
 ## La voz, lo primero
 
-Sirve para que las imágenes y los subtítulos vayan a la vez que tu voz. Graba lo que se dice en el Short con el móvil, mete el audio en la carpeta y pega esto. Vale para los cuatro estilos. **¿Tu Short no lleva voz? Sáltatelo.** (En el vídeo: PV)
+Sirve para que las imágenes y los subtítulos vayan a la vez que tu voz. Vale para los cuatro estilos. **¿Tu Short no lleva voz? Sáltatelo.** (En el vídeo: PV)
+
+1. Lee en voz alta el texto de tu Short y grábate con la grabadora del móvil, como una nota de voz. También vale una voz hecha con IA.
+2. Pasa ese audio al ordenador y mételo en la carpeta que tienes abierta en Claude Code.
+3. Pega esto:
 
 ```text
 En esta carpeta hay una grabación de voz con mi guion. Si no se llama
