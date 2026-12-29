@@ -5,7 +5,7 @@ Pulsa uno y copia sus prompts en orden. Lo que va entre [corchetes], cámbialo p
 ¿Aún no lo tienes instalado? [Empieza aquí](#es-tu-primera-vez).
 
 <details>
-<summary><h2>Estilo 1: personaje plano en un mundo 3D</h2></summary>
+<summary><b>Estilo 1: personaje plano en un mundo 3D</b></summary>
 
 Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
 
@@ -86,7 +86,7 @@ reference.png al mismo tamaño y hazme una lista de lo que es distinto.
 </details>
 
 <details>
-<summary><h2>Estilo 2: figuras de bloques de juguete</h2></summary>
+<summary><b>Estilo 2: figuras de bloques de juguete</b></summary>
 
 Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
 
@@ -163,7 +163,7 @@ Es solo un ejemplo: la tuya tendrá otros números.
 </details>
 
 <details>
-<summary><h2>Estilo 3: mapa en relieve 3D</h2></summary>
+<summary><b>Estilo 3: mapa en relieve 3D</b></summary>
 
 Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
 
@@ -242,7 +242,7 @@ Es solo un ejemplo: la tuya tendrá otros números.
 </details>
 
 <details>
-<summary><h2>Estilo 4: historias en una calle de noche</h2></summary>
+<summary><b>Estilo 4: historias en una calle de noche</b></summary>
 
 Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
 
