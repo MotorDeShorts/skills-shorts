@@ -10,7 +10,7 @@ En el mismo orden que en el vídeo. Copia, pega y mira lo que sale antes de pasa
 
 ## La voz, lo primero
 
-Vale para los cuatro estilos. Graba tu guion con el móvil, mete el archivo en la carpeta y pega esto. Así cada plano y cada subtítulo van con tu voz. (PV)
+Sirve para que las imágenes y los subtítulos vayan a la vez que tu voz. Graba lo que se dice en el Short con el móvil, mete el audio en la carpeta y pega esto. Vale para los cuatro estilos. **¿Tu Short no lleva voz? Sáltatelo.** (En el vídeo: PV)
 
 ```text
 En esta carpeta hay una grabación de voz con mi guion. Si no se llama
