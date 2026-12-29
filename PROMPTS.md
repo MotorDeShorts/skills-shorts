@@ -1,15 +1,31 @@
-# Elige tu Short
+# Los prompts del vídeo
 
-Pulsa uno y copia sus prompts en orden. Lo que va entre [corchetes], cámbialo por lo tuyo.
+En el mismo orden que en el vídeo. Copia, pega y mira lo que sale antes de pasar al siguiente. **Lo que va entre [corchetes] es nuestro ejemplo: pon lo tuyo.**
 
-¿Aún no lo tienes instalado? [Empieza aquí](#es-tu-primera-vez).
+- [La voz, lo primero](#la-voz-lo-primero)
+- [Estilo 1: personaje plano en un mundo 3D](#estilo-1-personaje-plano-en-un-mundo-3d)
+- [Estilo 2: figuras de bloques de juguete](#estilo-2-figuras-de-bloques-de-juguete)
+- [Estilo 3: mapa en relieve 3D](#estilo-3-mapa-en-relieve-3d)
+- [Estilo 4: historias en una calle de noche](#estilo-4-historias-en-una-calle-de-noche)
 
-<details>
-<summary><b>Estilo 1: personaje plano en un mundo 3D</b></summary>
+## La voz, lo primero
 
-Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
+Vale para los cuatro estilos. Graba tu guion con el móvil, mete el archivo en la carpeta y pega esto. Así cada plano y cada subtítulo van con tu voz. (PV)
 
-**1. Medir** · P1A
+```text
+En esta carpeta hay una grabación de voz con mi guion. Si no se llama
+voice.m4a, búscala y dime cómo se llama. Claude Code no puede escuchar
+audio por sí solo, así que instala una herramienta gratuita de voz a
+texto que funcione en este ordenador, transcribe la grabación y guarda
+en words.json el inicio y el final de cada palabra. Después haz que cada
+plano y cada subtítulo cuadren con esas palabras.
+```
+
+## Estilo 1: personaje plano en un mundo 3D
+
+### Paso 1 · Medir
+
+Pausa un Short de este estilo, haz una captura, métela en tu carpeta y pega esto. Claude saca las medidas. (P1A)
 
 ```text
 En esta carpeta hay una captura de pantalla de un Short cuyo aspecto
@@ -25,7 +41,9 @@ Guárdalo todo en measurements.md y marca lo que no hayas podido medir.
 Todavía no dibujes nada.
 ```
 
-**2. Dibujar tu personaje** · P1B
+### Paso 2 · Dibujar y superponer
+
+Dibuja tu personaje con esas medidas y lo pone encima de la captura, para ver qué no encaja. (P1B)
 
 ```text
 Dibuja mi propio personaje como una imagen 2D plana con los números de
@@ -37,7 +55,9 @@ amarillas]. Pon mi dibujo encima de reference.png, al mismo tamaño y al
 lista de todo lo que no encaje, con la diferencia en píxeles.
 ```
 
-**3. Corregir** · PC
+### Paso 3 · Corregir la lista
+
+Pega este cuando Claude te dé la lista de lo que no encaja. Corrige punto por punto, y repítelo hasta que encaje. (PC)
 
 ```text
 Corrige la lista que me acabas de dar, de uno en uno, usando siempre el
@@ -46,7 +66,37 @@ superponer mi imagen sobre reference.png al 50 % y enséñamela. No pases
 al siguiente punto hasta que ese encaje.
 ```
 
-**4. Hacer un plano** · P1E
+<details>
+<summary>Nuestra lista del vídeo (P1C). La tuya tendrá otros números</summary>
+
+> Corrige solo esto, de uno en uno, y enséñame otra vez la superposición después de cada cambio. 1. La cabeza: usa los puntos del contorno trazado, no la vuelvas a dibujar a partir de una descripción. 2. El cuerpo mide 124 px de ancho arriba y 144 abajo: ponlo en 133 y 134, y termínalo en y 1006, no en 1025. 3. Las piernas están separadas 65 px: ponlas a 42. 4. El horizonte está en y 710, con colinas: ponlo en 650, plano. 5. Las sombras son cortas y se alejan de la cámara: hazlas largas, hacia la cámara y hacia la izquierda. 6. El cielo es demasiado oscuro y está demasiado saturado: luminosidad 200 y saturación 0,04, no 103 y 0,73.
+
+</details>
+
+### Paso 4 · Tu historia
+
+Mira un Short que funcionó y apunta lo que se dice. Con esto sacas su orden y escribes una historia tuya. (H1)
+
+```text
+Debajo te pego lo que se dice en un Short que funcionó; lo he apuntado
+yo viéndolo. Hazme una lista de sus momentos, en orden, una línea por
+momento, con tus propias palabras y sin copiar sus frases. Después
+ayúdame a escribir una historia nueva sobre esos momentos, con mis
+propios personajes, objetos y chistes: tres versiones. [PEGA AQUÍ LO QUE
+HAS APUNTADO]
+```
+
+Después, comprueba que no has copiado frases. (H2)
+
+```text
+Compara mi guion con lo que te pegué de ese Short. Hazme una lista de
+todos los tramos de cuatro palabras seguidas que compartan los dos, y
+reescribe esas líneas.
+```
+
+### Paso 5 · Plano a plano
+
+Pide el movimiento de un plano cada vez. Este es nuestro ejemplo: cambia lo que pasa y los segundos. (P1E)
 
 ```text
 Plano 6, del segundo 17,5 al 19,4: vista general, con una pequeña
@@ -57,40 +107,11 @@ masticando. Todo son recortables planos: sin huesos ni articulaciones.
 Subtítulo: tres. Renderízalo primero en pequeño, como prueba.
 ```
 
-El último es nuestro ejemplo: cambia lo que pasa y los segundos por los tuyos. Repítelo con cada plano. Al final, pide a Claude que los una con tu voz y los subtítulos.
+## Estilo 2: figuras de bloques de juguete
 
-<details>
-<summary>Ver nuestra corrección del vídeo (P1C)</summary>
+### Paso 1 · Medir proporciones
 
-Es solo un ejemplo: la tuya tendrá otros números.
-
-> Corrige solo esto, de uno en uno, y enséñame otra vez la superposición después de cada cambio. 1. La cabeza: usa los puntos del contorno trazado, no la vuelvas a dibujar a partir de una descripción. 2. El cuerpo mide 124 px de ancho arriba y 144 abajo: ponlo en 133 y 134, y termínalo en y 1006, no en 1025. 3. Las piernas están separadas 65 px: ponlas a 42. 4. El horizonte está en y 710, con colinas: ponlo en 650, plano. 5. Las sombras son cortas y se alejan de la cámara: hazlas largas, hacia la cámara y hacia la izquierda. 6. El cielo es demasiado oscuro y está demasiado saturado: luminosidad 200 y saturación 0,04, no 103 y 0,73.
-
-**Un fotograma (extra, no sale en el vídeo)** · P1D
-
-```text
-Cuadro vertical, 1080x1920, montado en Blender. Usa measurements.md para
-el tamaño del personaje, el grosor de línea, el horizonte, los colores y
-el subtítulo. [CAMBIA ESTO POR TU ESCENA: Un prado verde enorme, vacío y
-llano, bajo un sol bajo, con sombras largas hacia la cámara y una valla
-de madera muy al fondo. Justo en el centro, una vaca adormilada, marrón
-y blanca: una imagen plana, como un recortable, que siempre mira a la
-cámara. Un ciclista, también un recortable plano, acaba de rebotar
-contra su costado y está sentado en la hierba. Subtítulo blanco con
-borde negro: una vaca.] Renderiza una imagen fija, ponla al lado de
-reference.png al mismo tamaño y hazme una lista de lo que es distinto.
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Estilo 2: figuras de bloques de juguete</b></summary>
-
-Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
-
-**1. Medir** · P2A
+Pausa un Short de este estilo, haz una captura, métela en tu carpeta y pega esto. Claude saca las medidas. (P2A)
 
 ```text
 En esta carpeta hay una captura de pantalla de un Short de bloques de
@@ -108,7 +129,9 @@ de la palabra en rojo en código hexadecimal. Guárdalo en
 measurements.md.
 ```
 
-**2. Montar tu muñeco** · P2B
+### Paso 2 · Construir
+
+Monta tu muñeco con esas proporciones. (P2B)
 
 ```text
 Monta en Blender mi propio muñeco de bloques de juguete con formas
@@ -121,7 +144,9 @@ encima de reference.png al 50 % de opacidad y al mismo tamaño, y hazme
 una lista de todo lo que no encaje.
 ```
 
-**3. Corregir** · PC
+### Paso 3 · Superponer y corregir
+
+Pega este cuando Claude te dé la lista de lo que no encaja. Corrige punto por punto, y repítelo hasta que encaje. (PC)
 
 ```text
 Corrige la lista que me acabas de dar, de uno en uno, usando siempre el
@@ -130,7 +155,16 @@ superponer mi imagen sobre reference.png al 50 % y enséñamela. No pases
 al siguiente punto hasta que ese encaje.
 ```
 
-**4. Hacer las caras** · P2D
+<details>
+<summary>Nuestra lista del vídeo (P2C). La tuya tendrá otros números</summary>
+
+> 1. La cabeza mide 0,92 del ancho del torso: ponla en 0,61, e igual de alta que de ancha. 2. Quita el cuello: la barbilla se apoya en el torso. 3. Los brazos miden 0,32 del ancho del torso: ponlos en 0,46, y cambia los dedos por una mano que sea un bloque liso. 4. El cielo es demasiado oscuro, #2395E2 arriba: ponlo en #84DAFB. 5. El subtítulo es demasiado grande: mayúsculas de 30 px de alto, no de 52, en dos líneas como mucho, en blanco y con una palabra en rojo.
+
+</details>
+
+### Paso 4 · Seis caras
+
+Hace todas las caras de una vez. Para actuar, solo hay que ir cambiándolas. (P2D)
 
 ```text
 Hazle seis caras como imágenes planas: neutra, desconcertada, sonrisa de
@@ -138,36 +172,11 @@ pillo, pánico con los ojos hacia arriba y la boca en zigzag, de
 listillo, y empapada. Enséñame las seis en una sola imagen.
 ```
 
-**5. Hacer un plano** · P2E
+## Estilo 3: mapa en relieve 3D
 
-```text
-Plano 5, del segundo 9,8 al 11,6: mira hacia arriba. Un número 3 rojo
-flota justo encima de su gorra. Cámbiale la cara a la de pánico. Detrás
-de él, más pequeño, su jefe, con traje gris, un bloque blanco en la
-cabeza y un 0 rojo encima. Subtítulo en mayúsculas, en dos líneas: EL
-TUYO: TRES, con TRES en rojo. Renderízalo primero en pequeño, como
-prueba.
-```
+### Paso 1 · Medir
 
-El último es nuestro ejemplo: cambia lo que pasa y los segundos por los tuyos. Repítelo con cada plano. Al final, pide a Claude que los una con tu voz y los subtítulos.
-
-<details>
-<summary>Ver nuestra corrección del vídeo (P2C)</summary>
-
-Es solo un ejemplo: la tuya tendrá otros números.
-
-> 1. La cabeza mide 0,92 del ancho del torso: ponla en 0,61, e igual de alta que de ancha. 2. Quita el cuello: la barbilla se apoya en el torso. 3. Los brazos miden 0,32 del ancho del torso: ponlos en 0,46, y cambia los dedos por una mano que sea un bloque liso. 4. El cielo es demasiado oscuro, #2395E2 arriba: ponlo en #84DAFB. 5. El subtítulo es demasiado grande: mayúsculas de 30 px de alto, no de 52, en dos líneas como mucho, en blanco y con una palabra en rojo.
-
-</details>
-
-</details>
-
-<details>
-<summary><b>Estilo 3: mapa en relieve 3D</b></summary>
-
-Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
-
-**1. Medir** · P3A
+Pausa un Short de este estilo, haz una captura, métela en tu carpeta y pega esto. Claude saca las medidas. (P3A)
 
 ```text
 En esta carpeta hay una captura de pantalla de un Short de mapas en 3D.
@@ -180,7 +189,9 @@ de los rótulos de los países, el ancho y el color de la línea de medida,
 y el tamaño y la altura del subtítulo. Guárdalo en measurements.md.
 ```
 
-**2. Hacer el mapa** · P3B
+### Paso 2 · Costas de verdad
+
+Descarga las costas reales de tu sitio y monta el mapa. No quites la última frase: algunos datos piden que los cites. (P3B)
 
 ```text
 Descarga datos abiertos y gratuitos de la línea de costa de [CAMBIA ESTO
@@ -193,7 +204,9 @@ archivo. Guarda cada fuente y su licencia en un archivo llamado
 LICENSES.md, y dime cuáles piden que se las cite.
 ```
 
-**3. Darle el aspecto** · P3C
+### Paso 3 · El aspecto
+
+Pone los colores, los nombres y la línea con la distancia. Comprueba tú esa distancia antes de publicar. (P3C)
 
 ```text
 Usa measurements.md. Vista casi cenital. Los dos territorios se salen
@@ -206,7 +219,9 @@ km]. Renderiza una imagen fija, ponla encima de reference.png al 50 % de
 opacidad y al mismo tamaño, y hazme una lista de todo lo que no encaje.
 ```
 
-**4. Corregir** · PC
+### Paso 4 · Superponer y corregir
+
+Pega este cuando Claude te dé la lista de lo que no encaja. Corrige punto por punto, y repítelo hasta que encaje. (PC)
 
 ```text
 Corrige la lista que me acabas de dar, de uno en uno, usando siempre el
@@ -215,38 +230,18 @@ superponer mi imagen sobre reference.png al 50 % y enséñamela. No pases
 al siguiente punto hasta que ese encaje.
 ```
 
-**5. Hacer un plano** · P3E
-
-```text
-Plano 4, del segundo 6,4 al 9,4: la cámara se inclina hasta unos 45
-grados y el mar se vacía, dejando ver un fondo marino marrón con curvas
-de nivel finas. Un ancla blanca sobre la línea amarilla, con la etiqueta
-~55 m. La forma del fondo marino es una ilustración, no una profundidad
-medida; solo la cifra es real. Renderízalo primero en pequeño, como
-prueba.
-```
-
-El último es nuestro ejemplo: cambia lo que pasa y los segundos por los tuyos. Repítelo con cada plano. Al final, pide a Claude que los una con tu voz y los subtítulos.
-
-Comprueba tú la distancia antes de publicar. Y si algún dato pide que lo cites, cítalo en la descripción.
-
 <details>
-<summary>Ver nuestra corrección del vídeo (P3D)</summary>
-
-Es solo un ejemplo: la tuya tendrá otros números.
+<summary>Nuestra lista del vídeo (P3D). La tuya tendrá otros números</summary>
 
 > 1. Los territorios son dos islas pequeñas, el 6 % y el 1,5 % del cuadro: acerca la cámara hasta que los dos se salgan por los bordes y cada uno ocupe entre el 12 y el 16 %. 2. La cámara está inclinada 45 grados: para el plano teñido, ponla casi en vertical, mirando hacia abajo. 3. El fondo marino es demasiado claro: baja su luminosidad media de 135 a 93. 4. La tierra proyecta sombras largas y duras sobre el fondo marino: desactiva esas sombras proyectadas. 5. Los rótulos llevan un contorno negro: quítaselo y ponles una sombra corta y suave.
 
 </details>
 
-</details>
+## Estilo 4: historias en una calle de noche
 
-<details>
-<summary><b>Estilo 4: historias en una calle de noche</b></summary>
+### Paso 1 · Medir
 
-Antes, guarda en la carpeta una captura de un Short que te guste. Basta con pausar y capturar.
-
-**1. Medir** · P4A
+Pausa un Short de este estilo, haz una captura, métela en tu carpeta y pega esto. Claude saca las medidas. (P4A)
 
 ```text
 En esta carpeta hay una captura de pantalla de un Short de calle de
@@ -260,7 +255,9 @@ colores en hexadecimal del asfalto, la acera, el paso de cebra, las
 ventanas encendidas y cada color del texto. Guárdalo en measurements.md.
 ```
 
-**2. Hacer la calle** · P4B
+### Paso 2 · La calle
+
+Construye tu calle con esas medidas. (P4B)
 
 ```text
 Usa measurements.md. Una esquina de noche, en cuadro vertical, vista
@@ -275,7 +272,9 @@ imagen fija, ponla encima de reference.png al 50 % de opacidad y al
 mismo tamaño, y hazme una lista de todo lo que no encaje.
 ```
 
-**3. Poner el personaje y las señales** · P4C
+### Paso 3 · Las señales
+
+Pone al personaje, el rastro de lo que sí hay que hacer, la X sobre el error y el texto. (P4C)
 
 ```text
 Un personaje pequeño, de más o menos una décima parte de la altura del
@@ -290,7 +289,9 @@ en minúsculas y negrita: [CAMBIA ESTO POR TU CONSEJO: cruza (en lima) /
 y da media vuelta (en blanco)].
 ```
 
-**4. Corregir** · PC
+### Paso 4 · Superponer y corregir
+
+Pega este cuando Claude te dé la lista de lo que no encaja. Corrige punto por punto, y repítelo hasta que encaje. (PC)
 
 ```text
 Corrige la lista que me acabas de dar, de uno en uno, usando siempre el
@@ -299,7 +300,16 @@ superponer mi imagen sobre reference.png al 50 % y enséñamela. No pases
 al siguiente punto hasta que ese encaje.
 ```
 
-**5. Hacer un plano** · P4E
+<details>
+<summary>Nuestra lista del vídeo (P4D). La tuya tendrá otros números</summary>
+
+> 1. La calle va a 17 grados en pantalla y debería subir a 34: gira la cámara de 30 a 55 grados y baja su ángulo de 33 a 28. 2. La X pesa demasiado: un trazo de 14 px, no de 21. 3. Quita los conos de luz de los faros sobre el asfalto y el resplandor de las farolas. 4. Las farolas son demasiado bajas: 2,6 veces la persona, no 1,4. 5. El rastro de la persona a la que siguen es lima, no amarillo.
+
+</details>
+
+### Paso 5 · Animar las señales
+
+Se mueven las señales, no la gente. En el vídeo se explica de palabra; este es el prompt que lo hace. (P4E)
 
 ```text
 Plano 4, del segundo 6,0 al 8,0: el rastro lima se dibuja solo por el
@@ -309,78 +319,4 @@ primero las señales; a ella le basta con un ciclo de andar. Renderízalo
 primero en pequeño, como prueba.
 ```
 
-El último es nuestro ejemplo: cambia lo que pasa y los segundos por los tuyos. Repítelo con cada plano. Al final, pide a Claude que los una con tu voz y los subtítulos.
-
 Son dibujos animados, no un consejo profesional de seguridad. Si te sientes en peligro, llama al número de emergencias de tu país.
-
-<details>
-<summary>Ver nuestra corrección del vídeo (P4D)</summary>
-
-Es solo un ejemplo: la tuya tendrá otros números.
-
-> 1. La calle va a 17 grados en pantalla y debería subir a 34: gira la cámara de 30 a 55 grados y baja su ángulo de 33 a 28. 2. La X pesa demasiado: un trazo de 14 px, no de 21. 3. Quita los conos de luz de los faros sobre el asfalto y el resplandor de las farolas. 4. Las farolas son demasiado bajas: 2,6 veces la persona, no 1,4. 5. El rastro de la persona a la que siguen es lima, no amarillo.
-
-</details>
-
-</details>
-
----
-
-## ¿Es tu primera vez?
-
-Abre [Claude Code](https://claude.com/claude-code) en una carpeta vacía y pega estos dos, solo una vez. Claude Code necesita un plan de pago; lo demás es gratis.
-
-**Instalar las skills** · PI
-
-```text
-Instala las cuatro skills gratis de
-https://github.com/MotorDeShorts/skills-shorts: clónalo en
-./skills-shorts (si no hay git, descarga el ZIP y descomprímelo ahí),
-ejecuta python3 skills-shorts/install.py (en Windows, python
-skills-shorts/install.py), ayúdame a arreglar lo que marque como MISSING
-y avísame cuando las cuatro skills estén listas.
-```
-
-**Probar Blender** · P0
-
-```text
-Busca Blender en este ordenador y dime qué versión es. Escribe un script
-de Python que monte un suelo gris, un cubo y un sol. Ejecuta Blender en
-segundo plano, sin ventana, renderiza una imagen vertical de 1080x1920
-en esta carpeta, ábrela tú mismo y dime qué ves. Si no encuentras
-Blender, dímelo, explícame cómo instalarlo y para ahí.
-```
-
-## Tu historia y tu voz
-
-**Escribir una historia nueva** · H1
-
-```text
-Debajo te pego lo que se dice en un Short que funcionó; lo he apuntado
-yo viéndolo. Hazme una lista de sus momentos, en orden, una línea por
-momento, con tus propias palabras y sin copiar sus frases. Después
-ayúdame a escribir una historia nueva sobre esos momentos, con mis
-propios personajes, objetos y chistes: tres versiones. [PEGA AQUÍ LO QUE
-HAS APUNTADO]
-```
-
-**Comprobar que no has copiado frases** · H2
-
-```text
-Compara mi guion con lo que te pegué de ese Short. Hazme una lista de
-todos los tramos de cuatro palabras seguidas que compartan los dos, y
-reescribe esas líneas.
-```
-
-**Poner tu voz** · PV
-
-Graba tu guion con el móvil y mete el archivo en la carpeta.
-
-```text
-En esta carpeta hay una grabación de voz con mi guion. Si no se llama
-voice.m4a, búscala y dime cómo se llama. Claude Code no puede escuchar
-audio por sí solo, así que instala una herramienta gratuita de voz a
-texto que funcione en este ordenador, transcribe la grabación y guarda
-en words.json el inicio y el final de cada palabra. Después haz que cada
-plano y cada subtítulo cuadren con esas palabras.
-```
