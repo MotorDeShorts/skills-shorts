@@ -12,7 +12,13 @@ Son cinco pasos. Cada prompt se copia con el botón que sale en su esquina.
 
    <a href="https://github.com/MotorDeShorts/skills-shorts/raw/descarga-mundo-3d/shorts-mundo-3d.zip"><img src="img/zip.png" width="420" alt="Descargar shorts-mundo-3d.zip"></a>
 
-   ¿Tu Mac lo abre solo? En **Safari › Ajustes › General**, quita **Abrir archivos “seguros” al descargarlos**. Descárgalo otra vez.
+   **¿Se abre solo al descargarlo?** Solo pasa en Mac con Safari. Se arregla así:
+
+   1. Abre Safari. Arriba a la izquierda, al lado de la manzana, pulsa **Safari › Ajustes…**
+   2. Entra en la primera pestaña, **General**.
+   3. Abajo del todo, quita la marca de **Abrir archivos “seguros” al descargarlos**.
+   4. Descarga el archivo otra vez. A Claude le das el que acaba en **.zip**, no la carpeta.
+
 2. Entra en [claude.ai](https://claude.ai) desde un ordenador y crea tu cuenta gratis.
 3. Pulsa en tu nombre, abajo a la izquierda. **Configuración › Capacidades**. Deja encendida la **ejecución de código y creación de archivos** (en algunas cuentas, **Crear y editar archivos**).
 4. Abre un chat nuevo, arrastra el archivo y espera a que suba.
