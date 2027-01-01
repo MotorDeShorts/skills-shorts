@@ -12,7 +12,7 @@ Son cinco pasos. Cada prompt se copia con el botón que sale en su esquina.
 
    <a href="https://github.com/MotorDeShorts/skills-shorts/raw/descarga-mundo-3d/shorts-mundo-3d.zip"><img src="img/zip.png" width="420" alt="Descargar shorts-mundo-3d.zip"></a>
 
-   **¿Se abre solo al descargarlo?** Solo pasa en Mac con Safari. Se arregla así:
+   **Solo si lo descargas con Safari, en un Mac.** ¿Usas Chrome u otro navegador? Sáltate esto. Safari puede abrir el archivo solo, y se arregla así:
 
    1. Abre Safari. Arriba a la izquierda, al lado de la manzana, pulsa **Safari › Ajustes…**
    2. Entra en la primera pestaña, **General**.
